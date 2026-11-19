@@ -8,7 +8,7 @@ public sealed record CatalogGroup(string Name, params string[] Items);
 /// <summary>One choosable item in a dropdown.</summary>
 public sealed record CatalogItem(string Name, string Group);
 
-/// <summary>A kind of thing you can log: medication, symptom, vital, appointment.</summary>
+/// <summary>A kind of thing you can log: medication, symptom, vital.</summary>
 public sealed class CategoryDef
 {
     public required string Id { get; init; }
@@ -89,19 +89,6 @@ public static class Catalog
                 new("Vitals", "Blood pressure", "Heart rate", "Temperature", "Oxygen saturation (SpO2)", "Respiratory rate"),
                 new("Body", "Weight", "Blood glucose", "Waist"),
                 new("Lifestyle", "Sleep (hours)", "Water (glasses)", "Steps", "Exercise (minutes)", "Caffeine", "Alcohol"),
-            },
-        },
-        new()
-        {
-            Id = "appointment", Title = "Appointments",
-            NameHint = "Choose or type an appointment…", DetailHint = "Where / who",
-            EmptyText = "No appointments.",
-            Accent = B("#3478F6"), Soft = B("#E8F0FE"), Ink = B("#1A4FAF"),
-            Groups = new CatalogGroup[]
-            {
-                new("Visits", "GP / family doctor", "Specialist", "Dentist", "Eye doctor", "Dermatologist", "Therapist", "Physiotherapy"),
-                new("Tests & procedures", "Blood test", "X-ray", "MRI / CT scan", "Vaccination", "Health check-up"),
-                new("Other", "Pharmacy pickup", "Telehealth call"),
             },
         },
     };

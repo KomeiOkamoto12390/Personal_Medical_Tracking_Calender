@@ -1,6 +1,6 @@
 # Medical Calendar
 
-A private, offline health log for Windows. Record medications, symptoms, vitals and appointments each day, review them on a calendar, and export a clean PDF report to bring to your doctor.
+A private, offline health log for Windows. Record medications, symptoms and vitals each day, review them on a calendar, and export a clean PDF report to bring to your doctor.
 
 Native Windows app (C# / WPF on .NET 10). No account, no cloud — your data stays on your PC. Installs per-user and updates itself without touching your data.
 
@@ -34,11 +34,10 @@ Native Windows app (C# / WPF on .NET 10). No account, no cloud — your data sta
 ## Features
 
 **Daily log (Today)**
-- Four categories, each with a searchable, grouped list of common items:
+- Three categories, each with a searchable, grouped list of common items:
   - **Medications** — pain & fever, allergy, digestion, cold & cough, respiratory, sleep, prescription, vitamins & supplements. Records dose and time.
   - **Symptoms** — general, pain, respiratory, digestive, mental & sleep, skin & eyes. Records severity (Mild / Moderate / Severe) and time.
   - **Vitals & measurements** — blood pressure, heart rate, temperature, SpO2, weight, blood glucose, sleep, water, steps and more. Records the value and time.
-  - **Appointments** — doctor visits, tests and procedures. Records where/who and time.
 - Free-text **Notes** for each day.
 - Type to filter the list. Anything not in the list is saved to **My items** so it's there next time; remove it with the × in the list.
 - Edit or delete any entry (hover it, or double-click it).
@@ -50,7 +49,7 @@ Native Windows app (C# / WPF on .NET 10). No account, no cloud — your data sta
 
 **Export**
 - Choose a period: last 7 days, 30 days, 3 months, 6 months, this year, all time, or custom dates.
-- Choose what to include: any combination of medications, symptoms, vitals, appointments and notes.
+- Choose what to include: any combination of medications, symptoms, vitals and notes.
 - **PDF report (A4):** a summary per category (how often, worst severity, doses used, every vital reading), then a day-by-day log. Optional name at the top. Page numbers. Japanese text supported.
 - **CSV** for Excel or other spreadsheets.
 

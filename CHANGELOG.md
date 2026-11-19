@@ -14,6 +14,9 @@ All notable changes to Medical Calendar are listed here. Versions follow [Semant
 - Licensed under the MIT License.
 - Automated tests (`dotnet test`).
 
+### Removed
+- **Appointments** category. It no longer appears on the Today page, in the calendar day panel or in export options. Appointments logged in earlier versions stay in your data file but are no longer shown or exported.
+
 ## [1.0.0] — 2026-11-05
 
 First production release.

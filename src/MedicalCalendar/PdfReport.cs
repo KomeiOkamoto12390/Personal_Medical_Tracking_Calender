@@ -141,10 +141,10 @@ public static class PdfReport
                     }
                     break;
                 }
-                default: // appointments and anything else: list every occurrence
+                default: // any category without a dedicated layout: list every occurrence
                 {
                     var t = NewTable(sec, 3.6, 2.2, 5.8, ContentCm - 11.6);
-                    Header(t, "Date", "Time", def.Id == "appointment" ? "Appointment" : "Item", "Details");
+                    Header(t, "Date", "Time", "Item", "Details");
                     foreach (var x in summary.SelectMany(s => s.Occurrences.Select(oc => (s.Name, oc))).OrderBy(x => x.oc.Date))
                         Row(t, FmtDate(x.oc.Date), x.oc.Time, x.Name, x.oc.Detail);
                     break;
@@ -232,7 +232,6 @@ public static class PdfReport
         "medication" => "Medication",
         "symptom" => "Symptom",
         "vital" => "Vital",
-        "appointment" => "Appointment",
         _ => Catalog.Find(categoryId)?.Title ?? categoryId,
     };
 
