@@ -253,6 +253,7 @@ Installed copies update themselves from this repository's **GitHub Releases**, u
 
 ## License
 
-[MIT](LICENSE) © 2026 Komei Okamoto.
+Copyright (c) 2026 Komei Okamoto. All rights reserved.
+This repository is source-available for viewing only. It is not open source.
 
-Third-party components are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+閲覧目的で公開しています。無断での使用・改変・再配布を禁止します。
